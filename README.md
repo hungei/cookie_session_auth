@@ -22,10 +22,10 @@ Test Profile
 Check lại profile sau khi logout
 ![Profile](./img/image10.png)
 
-### 5. Logout
+### 4. Logout
 Test Logout
 ![Logout](./img/image12.png)
-Sesion bị xóa sau khi log out
+cookie bị xóa sau khi log out
 ![Logout](./img/image11.png)
 
 
